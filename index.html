@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رزومه محمد جلال نبوی نیا</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Tahoma, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.9;
+}
+
+header {
+    background: #111c31;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 1px solid #26354d;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg,#111c31,#172c49);
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 11px 28px;
+    background: #0284c7;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #0369a1;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 65px 9%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 27px;
+    color: #38bdf8;
+    margin-bottom: 35px;
+}
+
+.card {
+    background: #111c31;
+    border: 1px solid #26354d;
+    border-radius: 14px;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 850px;
+    transition: .3s;
+}
+
+.card:hover {
+    border-color: #38bdf8;
+    transform: translateY(-4px);
+}
+
+.skills, .interests {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #172c49;
+    border: 1px solid #2563a6;
+    padding: 12px 22px;
+    border-radius: 9px;
+    color: #7dd3fc;
+}
+
+.interest {
+    background: #252044;
+    border: 1px solid #7c6bb5;
+    padding: 12px 22px;
+    border-radius: 9px;
+    color: #c4b5fd;
+}
+
+footer {
+    background: #060b16;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    border-top: 1px solid #26354d;
+}
+
+footer span {
+    color: #38bdf8;
+}
+
+#top {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MJ | Portfolio</div>
+
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#about">درباره من</a>
+        <a href="#skills">مهارت‌ها</a>
+        <a href="#interests">علاقه‌مندی‌ها</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>محمد جلال نبوی نیا</h1>
+    <p>علاقه‌مند به دنیای فناوری و برنامه‌نویسی</p>
+    <a href="#about" class="btn">مشاهده رزومه</a>
+</div>
+
+<section id="about">
+    <h2 class="section-title">درباره من</h2>
+
+    <div class="card">
+        <h3>سلام! خوش آمدید</h3>
+        <p>
+            من محمد جلال نبوی نیا هستم.
+            به دنیای برنامه‌نویسی، طراحی وب و فناوری
+            علاقه دارم و در مسیر یادگیری و پیشرفت
+            در این حوزه قدم برمی‌دارم.
+            هدف من یادگیری مهارت‌های جدید و ساخت
+            پروژه‌های کاربردی و خلاقانه است.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">مهارت‌های من</h2>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Python</div>
+        <div class="skill">Termux</div>
+        <div class="skill">کار با VS Code</div>
+        <div class="skill">GitHub</div>
+    </div>
+</section>
+
+<section id="interests">
+    <h2 class="section-title">علاقه‌مندی‌ها</h2>
+
+    <div class="interests">
+        <div class="interest">JavaScript</div>
+        <div class="interest">PHP</div>
+        <div class="interest">C++</div>
+        <div class="interest">طراحی وب</div>
+        <div class="interest">هوش مصنوعی</div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">اهداف من</h2>
+
+    <div class="card">
+        <p>
+            یادگیری زبان‌های برنامه‌نویسی جدید،
+            توسعه وب‌سایت‌های حرفه‌ای،
+            ساخت نرم‌افزار و پیشرفت در دنیای فناوری.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>ساخته شده توسط <span>محمد جلال نبوی نیا</span></p>
+    <p>© 2026 - تمامی حقوق محفوظ است.</p>
+</footer>
+
+<button id="top" onclick="goTop()">↑</button>
+
+<script>
+const topButton = document.getElementById("top");
+
+window.addEventListener("scroll", function() {
+    if (window.scrollY > 300) {
+        topButton.style.display = "block";
+    } else {
+        topButton.style.display = "none";
+    }
+});
+
+function goTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+console.log("Mohammed Jalal Web Portfolio Loaded!");
+</script>
+
+</body>
+</html>
